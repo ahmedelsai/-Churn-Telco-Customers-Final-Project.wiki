@@ -171,7 +171,7 @@ all dimension tables contained surrogate keys(separate key from source system na
 ![image](https://user-images.githubusercontent.com/84546354/158072377-8a0292bd-811d-4fb2-a961-3f7a0dc497a4.png)
 
 ***
-# 5.paginated reports
+# 6.paginated reports
 we wanted to create paginated reports and bin them to power BI service
 ![image](https://user-images.githubusercontent.com/84546354/158072555-fc2062c7-86ea-484f-9953-3faf92da3657.png)
 
@@ -179,7 +179,7 @@ we wanted to create paginated reports and bin them to power BI service
 
 ***
 
-# dashboards
+# 7.dashboards
 we built reports on power bi desktop and published them on power bi service
 ![image](https://user-images.githubusercontent.com/84546354/158072704-8f69e121-ab81-4945-844d-010087a4ee92.png)
 ![image](https://user-images.githubusercontent.com/84546354/158072720-029c894e-ebad-41e4-9972-75e2df26022c.png)
@@ -189,4 +189,27 @@ we built reports on power bi desktop and published them on power bi service
 
 ![image](https://user-images.githubusercontent.com/84546354/158072821-998ded64-baec-4220-b060-6a17580faa38.png)
 
+***
+
+
+
+# 8. recommendations
+* 
+![image](https://user-images.githubusercontent.com/84546354/158073019-39ec393a-b7ce-4c1a-aca3-820b0bbbf29b.png)
+* 
+![image](https://user-images.githubusercontent.com/84546354/158073026-e11c7909-95fa-4150-b427-2806cbd0abaf.png)
+* 
+![image](https://user-images.githubusercontent.com/84546354/158073030-85650c3a-6be5-40e9-acbe-1e26cff0c5e5.png)
+* 
+![image](https://user-images.githubusercontent.com/84546354/158073038-c90c175f-d262-433d-b05b-101e3d6bd363.png)
+* 
+![image](https://user-images.githubusercontent.com/84546354/158073042-0806f924-d4eb-452a-b9b2-c06cd201129e.png)
+* 
+![image](https://user-images.githubusercontent.com/84546354/158073049-f0ff7eee-6319-4029-8f24-005175fd2319.png)
+* 
+![image](https://user-images.githubusercontent.com/84546354/158073055-f7f3becf-e06c-48ac-85c8-285e4fa24a36.png)
+* 
+![image](https://user-images.githubusercontent.com/84546354/158073071-35b24853-329f-457c-9a7e-9839492022fa.png)
+* 
+![image](https://user-images.githubusercontent.com/84546354/158073082-67779492-0c2c-4e2a-aa6f-4e5f36009776.png)
 
