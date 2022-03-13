@@ -102,3 +102,11 @@ so we needed  **the second data source** which was data of company's employees a
 
 ## * exporting data into sql server
 tables were in csv format and techniques used to export them were s**ql server export and import wizard** and **bulk insert** statement
+
+***
+# 3.data cleaning
+## * filtering unwanted columns
+there were really many columns that wouldn't be useful for analysis 
+##  * cleaning strings
+## *  handling null values
+##  * handling duplicated values
