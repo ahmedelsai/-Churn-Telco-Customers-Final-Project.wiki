@@ -32,5 +32,14 @@ all dimension tables contained surrogate keys(separate key from source system na
 * semi additive ❌
 * non additive ❌
 
+***
+
+
+
+## ETL
+
+![image](https://user-images.githubusercontent.com/84546354/158072186-9eb5aa32-7e9b-4fed-9ae8-773dd32f9f56.png)
+![image](https://user-images.githubusercontent.com/84546354/158072203-e21f4c51-9d02-45db-b4ab-2723c7688c41.png)
+![image](https://user-images.githubusercontent.com/84546354/158072210-f04db58a-ae1d-4572-8135-1409b3115d5e.png)
 
 
