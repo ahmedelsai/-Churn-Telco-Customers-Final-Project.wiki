@@ -56,3 +56,24 @@ all dimension tables contained surrogate keys(separate key from source system na
 # 5.CUBES
 ![image](https://user-images.githubusercontent.com/84546354/158072371-f40fcf15-c94c-4df0-91a3-524a08bea91d.png)
 ![image](https://user-images.githubusercontent.com/84546354/158072377-8a0292bd-811d-4fb2-a961-3f7a0dc497a4.png)
+
+***
+# 5.paginated reports
+we wanted to create paginated reports and bin them to power BI service
+![image](https://user-images.githubusercontent.com/84546354/158072555-fc2062c7-86ea-484f-9953-3faf92da3657.png)
+
+![image](https://user-images.githubusercontent.com/84546354/158072542-d1d01548-3209-41a1-89ea-fc51c11943bd.png)
+
+***
+
+# dashboards
+we built reports on power bi desktop and published them on power bi service
+![image](https://user-images.githubusercontent.com/84546354/158072704-8f69e121-ab81-4945-844d-010087a4ee92.png)
+![image](https://user-images.githubusercontent.com/84546354/158072720-029c894e-ebad-41e4-9972-75e2df26022c.png)
+![image](https://user-images.githubusercontent.com/84546354/158072748-a60d827a-f018-4a3f-a075-b46cf1bcf389.png)
+![image](https://user-images.githubusercontent.com/84546354/158072760-0201b9f9-d9e5-4ad7-8779-c0081327d7c2.png)
+![image](https://user-images.githubusercontent.com/84546354/158072766-366e9c4a-daed-4bb7-b2c4-768c7cecdc7d.png)
+
+![image](https://user-images.githubusercontent.com/84546354/158072821-998ded64-baec-4220-b060-6a17580faa38.png)
+
+
