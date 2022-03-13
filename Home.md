@@ -213,3 +213,8 @@ we built reports on power bi desktop and published them on power bi service
 * 
 ![image](https://user-images.githubusercontent.com/84546354/158073082-67779492-0c2c-4e2a-aa6f-4e5f36009776.png)
 
+# presentation
+you can have a look at it , i put the file in code section 
+![image](https://user-images.githubusercontent.com/84546354/158073720-0202d367-a4e3-452e-96a5-8bdc10b3036b.png)
+
+
