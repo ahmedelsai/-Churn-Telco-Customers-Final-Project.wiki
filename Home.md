@@ -10,19 +10,18 @@ In this project, I will build dashboards that will Analyze telecommunication com
 1. question under analysis
 2. data acquisition
 3. data cleaning
-4. data base design
-5. data warehouse design and ETL
-6. analysis and cubes
-7. paginated reports
-8. dashboards
-9. recommendations
+4. data warehouse design and ETL
+5. analysis and cubes
+6. paginated reports
+7. dashboards
+8. recommendations
 
 ***
 # 1.question under analysis:
 what is the main reasons for churning out from our company?
 
 ***
-# 2. data acquistion
+# 2. data acquisition
 ## * selecting data sources
 This project uses freely available data from kaggle.
 **the first data source** is **https://www.kaggle.com/yeanzc/telco-customer-churn-ibm-dataset**Context
